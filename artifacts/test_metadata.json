@@ -1,0 +1,50 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"stateMutability": "payable",
+				"type": "fallback"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/test.sol": "test"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/test.sol": {
+			"keccak256": "0xd570ae56fdb0a82bc6c45a144ff6c41f6a20250fe45b0f45ed8af45ed8d00c5f",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://7d88ad1d2b23cb293506869c4d4c45ccdfabb383d0b52f93d902c3e131ae57e6",
+				"dweb:/ipfs/QmRWxQVUThpJAfiBxu1sPPHS37pUCGGRpnrhLV5fUk5ZCw"
+			]
+		}
+	},
+	"version": 1
+}
