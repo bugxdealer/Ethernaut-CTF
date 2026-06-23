@@ -1,0 +1,68 @@
+{
+	"compiler": {
+		"version": "0.8.24+commit.e11b9ed9"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "payable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_victim",
+						"type": "address"
+					}
+				],
+				"name": "attack",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"stateMutability": "payable",
+				"type": "receive"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/Selfdistruct/Selfdistruct.sol": "selfDistructAttack"
+		},
+		"evmVersion": "shanghai",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/Selfdistruct/Selfdistruct.sol": {
+			"keccak256": "0xe4e36339ca0438084f6adcf44ef654dea292191b05f1eeb49361a7172361d8ce",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://65aef3659aa716760b3e5fc53637452c2fa234cec0790968d7c40475513af8ba",
+				"dweb:/ipfs/QmcWToZiyTQmtrphQVydMjGo2i4ABQbgPbFwFLWQ7pzFQx"
+			]
+		}
+	},
+	"version": 1
+}
