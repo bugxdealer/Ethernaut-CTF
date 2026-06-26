@@ -59,5 +59,13 @@
         "file": "contracts/Selfdistruct/Selfdistruct.sol"
       }
     }
+  },
+  "contracts/Bug Reports/StealToken/stealtoken.sol": {
+    "__sources__": {
+      "contracts/Bug Reports/StealToken/stealtoken.sol": {
+        "content": "// SPDX-License-Identifier: MIT\npragma solidity ^0.8.20;\n// Read this Report\n// https://github.com/code-423n4/2023-02-kuma-findings/issues/3\ncontract BuggyToken {\n    mapping(address => uint256) public balances;\n\n    \n\n    function mint(address user, uint256 amount) public {\n        balances[user] += amount;\n    }\n\n    function transfer(address from, address to, uint256 amount) public {\n        require(balances[from] >= amount, \"Not enough balance\");\n\n        // Read balances first (temporary variables)\n        uint256 fromBalance = balances[from];\n        uint256 toBalance = balances[to];\n\n        // Calculate new balances\n        uint256 newFromBalance = fromBalance - amount;\n        uint256 newToBalance = toBalance + amount;\n\n        // Write back\n        balances[from] = newFromBalance;\n        balances[to] = newToBalance;\n    }\n}",
+        "file": "contracts/Bug Reports/StealToken/stealtoken.sol"
+      }
+    }
   }
 }
